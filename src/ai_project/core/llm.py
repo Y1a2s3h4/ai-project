@@ -19,6 +19,10 @@ while True:
     if user_query.strip() == "":
         print("Please enter a valid question.")
         continue
+    if user_query == "clear": 
+        messages = messages[:1]  # Keep only the system message
+        print("\nConversation history cleared!\n")
+        continue
     if user_query == "exit": 
         break
     try:
